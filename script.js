@@ -23,7 +23,7 @@ const CARDS_DATABASE = {
     familyName: "La forme",
     name: "L'Abeille",
     image: "images/Labeille.jpg",
-    meaning: "L'abeille incite à l'organisation, tel les catalogue, magazine ou les beaux livres."
+    meaning: "L'abeille incite à l'organisation, tel les catalogues, magazine ou les beaux livres."
   },
   "f1_4": {
     id: "f1_4",
